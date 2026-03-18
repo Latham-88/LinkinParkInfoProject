@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Linkin Park Archive</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="site-header">
+      <a class="brand" href="home.html">
+        <strong>LP Archive</strong>
+        <span>Multi-page fan project</span>
+      </a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" data-nav>
+        <a href="home.html" data-nav-link>Home</a>
+        <a href="albums.html" data-nav-link>Albums</a>
+        <a href="history.html" data-nav-link>History</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <span class="eyebrow">Home Repository</span>
+      <h1>Built From Sound And Static</h1>
+      <p>
+        This home page acts as the root repository for a small Linkin Park website, with separate pages for albums
+        and history. The visual direction keeps the industrial, atmospheric mood while the structure is now cleanly split.
+      </p>
+      <div class="hero-actions">
+        <a class="button primary" href="albums.html">Open Albums Repository</a>
+        <a class="button secondary" href="history.html">Open History Repository</a>
+      </div>
+      <div class="stats">
+        <article class="stat">
+          <strong>3</strong>
+          <span>Standalone page repositories</span>
+        </article>
+        <article class="stat">
+          <strong>7</strong>
+          <span>Studio albums</span>
+        </article>
+        <article class="stat">
+          <strong>2000</strong>
+          <span>Breakout year</span>
+        </article>
+        <article class="stat">
+          <strong>Shared</strong>
+          <span>CSS and JavaScript assets</span>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <div>
+          <h2>Page Repositories</h2>
+          <p>Each section below points to a separate folder with its own page while using the same design system.</p>
+        </div>
+      </div>
+
+      <div class="repo-grid">
+        <article class="repo-card">
+          <div class="repo-top">
+            <span class="repo-type">Repository 01</span>
+            <span>Home</span>
+          </div>
+          <h3>Landing Overview</h3>
+          <p>
+            A high-level introduction to the project, the band, and the structure of the site. This is the main
+            entry point and the place to route visitors into the deeper pages.
+          </p>
+          <div class="tags">
+            <span>Hero</span>
+            <span>Navigation</span>
+            <span>Overview</span>
+          </div>
+          <a class="repo-link" href="home.html">Open repository</a>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-top">
+            <span class="repo-type">Repository 02</span>
+            <span>Albums</span>
+          </div>
+          <h3>Discography Files</h3>
+          <p>
+            Focused on key albums, sonic shifts, and standout tracks. This page is built as a dedicated discography
+            repository rather than burying everything in one long document.
+          </p>
+          <div class="tags">
+            <span>Hybrid Theory</span>
+            <span>Meteora</span>
+            <span>Concept Era</span>
+          </div>
+          <a class="repo-link" href="albums.html">Open repository</a>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-top">
+            <span class="repo-type">Repository 03</span>
+            <span>History</span>
+          </div>
+          <h3>Legacy Archive</h3>
+          <p>
+            Covers the band timeline, evolution, and long-term influence. This page gives the project a separate
+            narrative space for context rather than mixing it with album notes.
+          </p>
+          <div class="tags">
+            <span>Timeline</span>
+            <span>Influence</span>
+            <span>Legacy</span>
+          </div>
+          <a class="repo-link" href="history.html">Open repository</a>
+        </article>
+      </div>
+
+      <div class="split-panel">
+        <section>
+          <span class="repo-type">Structure</span>
+          <h2>Shared Assets</h2>
+          <p>
+            Instead of repeating CSS and JavaScript in every page, the project now pulls from a shared asset layer.
+            That keeps style changes centralized and makes it easier to extend the site later.
+          </p>
+          <div class="tags">
+            <span>assets/css/style.css</span>
+            <span>assets/js/site.js</span>
+          </div>
+        </section>
+        <section>
+          <span class="repo-type">Next Step</span>
+          <h2>Expandable Layout</h2>
+          <p>
+            You can now add more folders such as `lyrics`, `media`, or `tour` without redesigning the whole site.
+          </p>
+          <a class="button secondary" href="albums.html">Continue to Albums</a>
+        </section>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>Fan-made concept site with separate repositories for home, albums, and history.</p>
+    </footer>
+  </main>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
